@@ -1,0 +1,94 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Hotel Booking</title>
+    <style>
+        body {
+            font-family: Arial;
+            background: #f2f2f2;
+            text-align: center;
+        }
+        .container {
+            background: white;
+            width: 350px;
+            margin: 50px auto;
+            padding: 25px;
+            border-radius: 10px;
+        }
+        input, select, button {
+            width: 90%;
+            padding: 10px;
+            margin: 8px;
+        }
+        button {
+            background: #2874a6;
+            color: white;
+            border: none;
+            cursor: pointer;
+        }
+        #confirmation {
+            color: green;
+            display: none;
+        }
+    </style>
+</head>
+<body>
+
+<div class="container">
+    <h2>Sunshine Hotel</h2>
+    <h3>Room Booking</h3>
+
+    <form id="bookingForm">
+        <input type="text" id="name" placeholder="Customer Name" required>
+        <input type="email" id="email" placeholder="Email" required>
+        <input type="tel" id="phone" placeholder="Phone Number" required>
+
+        <select id="room" required>
+            <option value="">Select Room</option>
+            <option value="Standard Room">Standard Room</option>
+            <option value="Deluxe Room">Deluxe Room</option>
+        </select>
+
+        <input type="date" id="checkin" required>
+        <input type="date" id="checkout" required>
+
+        <button type="submit">Book Now</button>
+    </form>
+
+    <div id="confirmation">
+        <h3>Booking Successful!</h3>
+        <p id="bookingDetails"></p>
+    </div>
+</div>
+
+<script>
+document.getElementById("bookingForm").addEventListener("submit", function(e) {
+    e.preventDefault();
+
+    let name = document.getElementById("name").value;
+    let email = document.getElementById("email").value;
+    let phone = document.getElementById("phone").value;
+    let room = document.getElementById("room").value;
+    let checkin = document.getElementById("checkin").value;
+    let checkout = document.getElementById("checkout").value;
+
+    if (checkout <= checkin) {
+        alert("Check-out date must be after check-in date");
+        return;
+    }
+
+    document.getElementById("bookingDetails").innerHTML =
+        "Name: " + name + "<br>" +
+        "Email: " + email + "<br>" +
+        "Phone: " + phone + "<br>" +
+        "Room: " + room + "<br>" +
+        "Check-in: " + checkin + "<br>" +
+        "Check-out: " + checkout;
+
+    document.getElementById("confirmation").style.display = "block";
+});
+</script>
+
+</body>
+</html>
