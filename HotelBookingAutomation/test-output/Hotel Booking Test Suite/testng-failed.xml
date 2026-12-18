@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="Failed suite [Hotel Booking Test Suite]">
+  <test thread-count="5" name="Hotel Booking Tests(failed)">
+    <classes>
+      <class name="com.hotel.tests.HotelBookingTest">
+        <methods>
+          <include name="verifyBookingForm"/>
+          <include name="tearDown"/>
+          <include name="verifyTitle"/>
+          <include name="setUp"/>
+        </methods>
+      </class> <!-- com.hotel.tests.HotelBookingTest -->
+      <class name="com.hotel.tests.MultipleCustomerTest">
+        <methods>
+          <include name="bookMultipleCustomers"/>
+          <include name="tearDown"/>
+          <include name="setUp"/>
+        </methods>
+      </class> <!-- com.hotel.tests.MultipleCustomerTest -->
+    </classes>
+  </test> <!-- Hotel Booking Tests(failed) -->
+</suite> <!-- Failed suite [Hotel Booking Test Suite] -->

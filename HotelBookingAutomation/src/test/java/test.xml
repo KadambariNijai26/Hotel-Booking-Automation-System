@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<suite name="Hotel Booking Test Suite">
+
+    <test name="Hotel Booking Tests">
+
+        <classes>
+
+            <class name="com.hotel.tests.HotelBookingTest"/>
+
+            <class name="com.hotel.tests.MultipleCustomerTest"/>
+
+        </classes>
+
+    </test>
+
+</suite>

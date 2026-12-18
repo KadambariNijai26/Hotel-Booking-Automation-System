@@ -1,0 +1,408 @@
+<!DOCTYPE html>
+
+<html>
+  <head>
+  <meta charset='utf-8'>
+  <title>TestNG reports</title>
+
+    <link type="text/css" href="testng-reports1.css" rel="stylesheet" id="ultra" />
+    <link type="text/css" href="testng-reports.css" rel="stylesheet" id="retro" disabled="false"/>
+    <script type="text/javascript" src="jquery-3.6.0.min.js"></script>
+    <script type="text/javascript" src="testng-reports.js"></script>
+    <script type="text/javascript" src="https://www.google.com/jsapi"></script>
+    <script type='text/javascript'>
+      google.load('visualization', '1', {packages:['table']});
+      google.setOnLoadCallback(drawTable);
+      var suiteTableInitFunctions = new Array();
+      var suiteTableData = new Array();
+    </script>
+    <!--
+      <script type="text/javascript" src="jquery-ui/js/jquery-ui-1.8.16.custom.min.js"></script>
+     -->
+  </head>
+
+  <body>    <div class="top-banner-root">
+      <span class="top-banner-title-font">Test results</span>
+      <button id="button" class="button">Switch Retro Theme</button> <!-- button -->
+      <br/>
+      <span class="top-banner-font-1">1 suite</span>
+    </div> <!-- top-banner-root -->
+    <div class="navigator-root">
+      <div class="navigator-suite-header">
+        <span>All suites</span>
+        <a href="#" title="Collapse/expand all the suites" class="collapse-all-link">
+          <img src="collapseall.gif" class="collapse-all-icon">
+          </img> <!-- collapse-all-icon -->
+        </a> <!-- collapse-all-link -->
+      </div> <!-- navigator-suite-header -->
+      <div class="suite">
+        <div class="rounded-window">
+          <div class="suite-header light-rounded-window-top">
+            <a href="#" panel-name="suite-Hotel_Booking_Test_Suite" class="navigator-link">
+              <span class="suite-name border-passed">Hotel Booking Test Suite</span>
+            </a> <!-- navigator-link -->
+          </div> <!-- suite-header light-rounded-window-top -->
+          <div class="navigator-suite-content">
+            <div class="suite-section-title">
+              <span>Info</span>
+            </div> <!-- suite-section-title -->
+            <div class="suite-section-content">
+              <ul>
+                <li>
+                  <a href="#" panel-name="test-xml-Hotel_Booking_Test_Suite" class="navigator-link ">
+                    <span>C:\Users\Ankit\eclipse-workspace\HotelBookingAutomation\src\test\java\test.xml</span>
+                  </a> <!-- navigator-link  -->
+                </li>
+                <li>
+                  <a href="#" panel-name="testlist-Hotel_Booking_Test_Suite" class="navigator-link ">
+                    <span class="test-stats">1 test</span>
+                  </a> <!-- navigator-link  -->
+                </li>
+                <li>
+                  <a href="#" panel-name="group-Hotel_Booking_Test_Suite" class="navigator-link ">
+                    <span>0 groups</span>
+                  </a> <!-- navigator-link  -->
+                </li>
+                <li>
+                  <a href="#" panel-name="times-Hotel_Booking_Test_Suite" class="navigator-link ">
+                    <span>Times</span>
+                  </a> <!-- navigator-link  -->
+                </li>
+                <li>
+                  <a href="#" panel-name="reporter-Hotel_Booking_Test_Suite" class="navigator-link ">
+                    <span>Reporter output</span>
+                  </a> <!-- navigator-link  -->
+                </li>
+                <li>
+                  <a href="#" panel-name="ignored-methods-Hotel_Booking_Test_Suite" class="navigator-link ">
+                    <span>Ignored methods</span>
+                  </a> <!-- navigator-link  -->
+                </li>
+                <li>
+                  <a href="#" panel-name="chronological-Hotel_Booking_Test_Suite" class="navigator-link ">
+                    <span>Chronological view</span>
+                  </a> <!-- navigator-link  -->
+                </li>
+              </ul>
+            </div> <!-- suite-section-content -->
+            <div class="result-section">
+              <div class="suite-section-title">
+                <span>Results</span>
+              </div> <!-- suite-section-title -->
+              <div class="suite-section-content">
+                <ul>
+                  <li>
+                    <span class="method-stats">8 methods,   8 passed</span>
+                  </li>
+                  <li>
+                    <span class="method-list-title passed">Passed methods</span>
+                    <span class="show-or-hide-methods passed">
+                      <a href="#" panel-name="suite-Hotel_Booking_Test_Suite" class="hide-methods passed suite-Hotel_Booking_Test_Suite"> (hide)</a> <!-- hide-methods passed suite-Hotel_Booking_Test_Suite -->
+                      <a href="#" panel-name="suite-Hotel_Booking_Test_Suite" class="show-methods passed suite-Hotel_Booking_Test_Suite"> (show)</a> <!-- show-methods passed suite-Hotel_Booking_Test_Suite -->
+                    </span>
+                    <div class="method-list-content passed suite-Hotel_Booking_Test_Suite">
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Hotel_Booking_Test_Suite" title="com.hotel.tests.MultipleCustomerTest" class="method navigator-link" hash-for-method="bookMultipleCustomers(Ankit, ankit@gmail.com, 9876543211, Standard Room, 2026-12-19, 2026-12-20)">bookMultipleCustomers(Ankit, ankit@gmail.com, 9876543211, Standard Room, 2026-12-19, 2026-12-20)</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Hotel_Booking_Test_Suite" title="com.hotel.tests.MultipleCustomerTest" class="method navigator-link" hash-for-method="bookMultipleCustomers(Rahul, Rahul@gmail.com, 9876567890, Standard Room, 2026-12-19, 2026-12-21)">bookMultipleCustomers(Rahul, Rahul@gmail.com, 9876567890, Standard Room, 2026-12-19, 2026-12-21)</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Hotel_Booking_Test_Suite" title="com.hotel.tests.MultipleCustomerTest" class="method navigator-link" hash-for-method="bookMultipleCustomers(Aditi, Aditi@gmail.com, 9876673152, Deluxe Room, 2026-12-19, 2026-12-21)">bookMultipleCustomers(Aditi, Aditi@gmail.com, 9876673152, Deluxe Room, 2026-12-19, 2026-12-21)</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Hotel_Booking_Test_Suite" title="com.hotel.tests.MultipleCustomerTest" class="method navigator-link" hash-for-method="bookMultipleCustomers(Ritika, Ritika@gmail.com, 9876555612,  Deluxe Room, 2026-12-19, 2026-12-21)">bookMultipleCustomers(Ritika, Ritika@gmail.com, 9876555612,  Deluxe Room, 2026-12-19, 2026-12-21)</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Hotel_Booking_Test_Suite" title="com.hotel.tests.MultipleCustomerTest" class="method navigator-link" hash-for-method="bookMultipleCustomers(Sarth, Sarth@gmail.com, 9034563127,  Standard Room, 2026-12-19, 2026-12-21)">bookMultipleCustomers(Sarth, Sarth@gmail.com, 9034563127,  Standard Room, 2026-12-19, 2026-12-21)</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Hotel_Booking_Test_Suite" title="com.hotel.tests.MultipleCustomerTest" class="method navigator-link" hash-for-method="bookMultipleCustomers(Kadambari, kadambari@gmail.com, 9876543210, Deluxe Room, 2026-12-19, 2026-12-20)">bookMultipleCustomers(Kadambari, kadambari@gmail.com, 9876543210, Deluxe Room, 2026-12-19, 2026-12-20)</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Hotel_Booking_Test_Suite" title="com.hotel.tests.HotelBookingTest" class="method navigator-link" hash-for-method="verifyBookingForm">verifyBookingForm</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Hotel_Booking_Test_Suite" title="com.hotel.tests.HotelBookingTest" class="method navigator-link" hash-for-method="verifyTitle">verifyTitle</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                    </div> <!-- method-list-content passed suite-Hotel_Booking_Test_Suite -->
+                  </li>
+                </ul>
+              </div> <!-- suite-section-content -->
+            </div> <!-- result-section -->
+          </div> <!-- navigator-suite-content -->
+        </div> <!-- rounded-window -->
+      </div> <!-- suite -->
+    </div> <!-- navigator-root -->
+    <div class="wrapper">
+      <div class="main-panel-root">
+        <div panel-name="suite-Hotel_Booking_Test_Suite" class="panel Hotel_Booking_Test_Suite">
+          <div class="suite-Hotel_Booking_Test_Suite-class-passed">
+            <div class="main-panel-header rounded-window-top">
+              <img src="passed.png"/>
+              <span class="class-name">com.hotel.tests.HotelBookingTest</span>
+            </div> <!-- main-panel-header rounded-window-top -->
+            <div class="main-panel-content rounded-window-bottom">
+              <div class="method">
+                <div class="method-content">
+                  <a name="verifyBookingForm">
+                  </a> <!-- verifyBookingForm -->
+                  <span class="method-name">verifyBookingForm</span>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="verifyTitle">
+                  </a> <!-- verifyTitle -->
+                  <span class="method-name">verifyTitle</span>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+            </div> <!-- main-panel-content rounded-window-bottom -->
+          </div> <!-- suite-Hotel_Booking_Test_Suite-class-passed -->
+          <div class="suite-Hotel_Booking_Test_Suite-class-passed">
+            <div class="main-panel-header rounded-window-top">
+              <img src="passed.png"/>
+              <span class="class-name">com.hotel.tests.MultipleCustomerTest</span>
+            </div> <!-- main-panel-header rounded-window-top -->
+            <div class="main-panel-content rounded-window-bottom">
+              <div class="method">
+                <div class="method-content">
+                  <a name="bookMultipleCustomers(Ankit, ankit@gmail.com, 9876543211, Standard Room, 2026-12-19, 2026-12-20)">
+                  </a> <!-- bookMultipleCustomers(Ankit, ankit@gmail.com, 9876543211, Standard Room, 2026-12-19, 2026-12-20) -->
+                  <span class="method-name">bookMultipleCustomers</span>
+                  <span class="parameters">(Ankit,ankit@gmail.com,9876543211,Standard Room,2026-12-19,2026-12-20)</span>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="bookMultipleCustomers(Rahul, Rahul@gmail.com, 9876567890, Standard Room, 2026-12-19, 2026-12-21)">
+                  </a> <!-- bookMultipleCustomers(Rahul, Rahul@gmail.com, 9876567890, Standard Room, 2026-12-19, 2026-12-21) -->
+                  <span class="method-name">bookMultipleCustomers</span>
+                  <span class="parameters">(Rahul,Rahul@gmail.com,9876567890,Standard Room,2026-12-19,2026-12-21)</span>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="bookMultipleCustomers(Aditi, Aditi@gmail.com, 9876673152, Deluxe Room, 2026-12-19, 2026-12-21)">
+                  </a> <!-- bookMultipleCustomers(Aditi, Aditi@gmail.com, 9876673152, Deluxe Room, 2026-12-19, 2026-12-21) -->
+                  <span class="method-name">bookMultipleCustomers</span>
+                  <span class="parameters">(Aditi,Aditi@gmail.com,9876673152,Deluxe Room,2026-12-19,2026-12-21)</span>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="bookMultipleCustomers(Ritika, Ritika@gmail.com, 9876555612,  Deluxe Room, 2026-12-19, 2026-12-21)">
+                  </a> <!-- bookMultipleCustomers(Ritika, Ritika@gmail.com, 9876555612,  Deluxe Room, 2026-12-19, 2026-12-21) -->
+                  <span class="method-name">bookMultipleCustomers</span>
+                  <span class="parameters">(Ritika,Ritika@gmail.com,9876555612, Deluxe Room,2026-12-19,2026-12-21)</span>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="bookMultipleCustomers(Sarth, Sarth@gmail.com, 9034563127,  Standard Room, 2026-12-19, 2026-12-21)">
+                  </a> <!-- bookMultipleCustomers(Sarth, Sarth@gmail.com, 9034563127,  Standard Room, 2026-12-19, 2026-12-21) -->
+                  <span class="method-name">bookMultipleCustomers</span>
+                  <span class="parameters">(Sarth,Sarth@gmail.com,9034563127, Standard Room,2026-12-19,2026-12-21)</span>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="bookMultipleCustomers(Kadambari, kadambari@gmail.com, 9876543210, Deluxe Room, 2026-12-19, 2026-12-20)">
+                  </a> <!-- bookMultipleCustomers(Kadambari, kadambari@gmail.com, 9876543210, Deluxe Room, 2026-12-19, 2026-12-20) -->
+                  <span class="method-name">bookMultipleCustomers</span>
+                  <span class="parameters">(Kadambari,kadambari@gmail.com,9876543210,Deluxe Room,2026-12-19,2026-12-20)</span>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+            </div> <!-- main-panel-content rounded-window-bottom -->
+          </div> <!-- suite-Hotel_Booking_Test_Suite-class-passed -->
+        </div> <!-- panel Hotel_Booking_Test_Suite -->
+        <div panel-name="test-xml-Hotel_Booking_Test_Suite" class="panel">
+          <div class="main-panel-header rounded-window-top">
+            <span class="header-content">C:\Users\Ankit\eclipse-workspace\HotelBookingAutomation\src\test\java\test.xml</span>
+          </div> <!-- main-panel-header rounded-window-top -->
+          <div class="main-panel-content rounded-window-bottom">
+            <pre>
+&lt;?xml version=&quot;1.0&quot; encoding=&quot;UTF-8&quot;?&gt;
+&lt;!DOCTYPE suite SYSTEM &quot;https://testng.org/testng-1.0.dtd&quot;&gt;
+&lt;suite name=&quot;Hotel Booking Test Suite&quot;&gt;
+  &lt;test thread-count=&quot;5&quot; name=&quot;Hotel Booking Tests&quot;&gt;
+    &lt;classes&gt;
+      &lt;class name=&quot;com.hotel.tests.HotelBookingTest&quot;/&gt;
+      &lt;class name=&quot;com.hotel.tests.MultipleCustomerTest&quot;/&gt;
+    &lt;/classes&gt;
+  &lt;/test&gt; &lt;!-- Hotel Booking Tests --&gt;
+&lt;/suite&gt; &lt;!-- Hotel Booking Test Suite --&gt;
+            </pre>
+          </div> <!-- main-panel-content rounded-window-bottom -->
+        </div> <!-- panel -->
+        <div panel-name="testlist-Hotel_Booking_Test_Suite" class="panel">
+          <div class="main-panel-header rounded-window-top">
+            <span class="header-content">Tests for Hotel Booking Test Suite</span>
+          </div> <!-- main-panel-header rounded-window-top -->
+          <div class="main-panel-content rounded-window-bottom">
+            <ul>
+              <li>
+                <span class="test-name">Hotel Booking Tests (2 classes)</span>
+              </li>
+            </ul>
+          </div> <!-- main-panel-content rounded-window-bottom -->
+        </div> <!-- panel -->
+        <div panel-name="group-Hotel_Booking_Test_Suite" class="panel">
+          <div class="main-panel-header rounded-window-top">
+            <span class="header-content">Groups for Hotel Booking Test Suite</span>
+          </div> <!-- main-panel-header rounded-window-top -->
+          <div class="main-panel-content rounded-window-bottom">
+          </div> <!-- main-panel-content rounded-window-bottom -->
+        </div> <!-- panel -->
+        <div panel-name="times-Hotel_Booking_Test_Suite" class="panel">
+          <div class="main-panel-header rounded-window-top">
+            <span class="header-content">Times for Hotel Booking Test Suite</span>
+          </div> <!-- main-panel-header rounded-window-top -->
+          <div class="main-panel-content rounded-window-bottom">
+            <div class="times-div">
+              <script type="text/javascript">
+suiteTableInitFunctions.push('tableData_Hotel_Booking_Test_Suite');
+function tableData_Hotel_Booking_Test_Suite() {
+var data = new google.visualization.DataTable();
+data.addColumn('number', 'Number');
+data.addColumn('string', 'Method');
+data.addColumn('string', 'Class');
+data.addColumn('number', 'Time (ms)');
+data.addRows(8);
+data.setCell(0, 0, 0)
+data.setCell(0, 1, 'bookMultipleCustomers')
+data.setCell(0, 2, 'com.hotel.tests.MultipleCustomerTest')
+data.setCell(0, 3, 2642);
+data.setCell(1, 0, 1)
+data.setCell(1, 1, 'bookMultipleCustomers')
+data.setCell(1, 2, 'com.hotel.tests.MultipleCustomerTest')
+data.setCell(1, 3, 2546);
+data.setCell(2, 0, 2)
+data.setCell(2, 1, 'bookMultipleCustomers')
+data.setCell(2, 2, 'com.hotel.tests.MultipleCustomerTest')
+data.setCell(2, 3, 2479);
+data.setCell(3, 0, 3)
+data.setCell(3, 1, 'bookMultipleCustomers')
+data.setCell(3, 2, 'com.hotel.tests.MultipleCustomerTest')
+data.setCell(3, 3, 2464);
+data.setCell(4, 0, 4)
+data.setCell(4, 1, 'bookMultipleCustomers')
+data.setCell(4, 2, 'com.hotel.tests.MultipleCustomerTest')
+data.setCell(4, 3, 2453);
+data.setCell(5, 0, 5)
+data.setCell(5, 1, 'bookMultipleCustomers')
+data.setCell(5, 2, 'com.hotel.tests.MultipleCustomerTest')
+data.setCell(5, 3, 2439);
+data.setCell(6, 0, 6)
+data.setCell(6, 1, 'verifyBookingForm')
+data.setCell(6, 2, 'com.hotel.tests.HotelBookingTest')
+data.setCell(6, 3, 118);
+data.setCell(7, 0, 7)
+data.setCell(7, 1, 'verifyTitle')
+data.setCell(7, 2, 'com.hotel.tests.HotelBookingTest')
+data.setCell(7, 3, 22);
+window.suiteTableData['Hotel_Booking_Test_Suite']= { tableData: data, tableDiv: 'times-div-Hotel_Booking_Test_Suite'}
+return data;
+}
+              </script>
+              <span class="suite-total-time">Total running time: 15 seconds</span>
+              <div id="times-div-Hotel_Booking_Test_Suite">
+              </div> <!-- times-div-Hotel_Booking_Test_Suite -->
+            </div> <!-- times-div -->
+          </div> <!-- main-panel-content rounded-window-bottom -->
+        </div> <!-- panel -->
+        <div panel-name="reporter-Hotel_Booking_Test_Suite" class="panel">
+          <div class="main-panel-header rounded-window-top">
+            <span class="header-content">Reporter output for Hotel Booking Test Suite</span>
+          </div> <!-- main-panel-header rounded-window-top -->
+          <div class="main-panel-content rounded-window-bottom">
+          </div> <!-- main-panel-content rounded-window-bottom -->
+        </div> <!-- panel -->
+        <div panel-name="ignored-methods-Hotel_Booking_Test_Suite" class="panel">
+          <div class="main-panel-header rounded-window-top">
+            <span class="header-content">0 ignored methods</span>
+          </div> <!-- main-panel-header rounded-window-top -->
+          <div class="main-panel-content rounded-window-bottom">
+          </div> <!-- main-panel-content rounded-window-bottom -->
+        </div> <!-- panel -->
+        <div panel-name="chronological-Hotel_Booking_Test_Suite" class="panel">
+          <div class="main-panel-header rounded-window-top">
+            <span class="header-content">Methods in chronological order</span>
+          </div> <!-- main-panel-header rounded-window-top -->
+          <div class="main-panel-content rounded-window-bottom">
+            <div class="chronological-class">
+              <div class="chronological-class-name">com.hotel.tests.HotelBookingTest</div> <!-- chronological-class-name -->
+              <div class="configuration-class before">
+                <span class="method-name">setUp</span>
+                <span class="method-start">0 ms</span>
+              </div> <!-- configuration-class before -->
+              <div class="test-method">
+                <span class="method-name">verifyTitle</span>
+                <span class="method-start">1844 ms</span>
+              </div> <!-- test-method -->
+              <div class="test-method">
+                <span class="method-name">verifyBookingForm</span>
+                <span class="method-start">1873 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-class after">
+                <span class="method-name">tearDown</span>
+                <span class="method-start">1993 ms</span>
+              </div> <!-- configuration-class after -->
+            </div> <!-- chronological-class -->
+            <div class="chronological-class">
+              <div class="chronological-class-name">com.hotel.tests.MultipleCustomerTest</div> <!-- chronological-class-name -->
+              <div class="configuration-class before">
+                <span class="method-name">setUp</span>
+                <span class="method-start">2205 ms</span>
+              </div> <!-- configuration-class before -->
+              <div class="test-method">
+                <span class="method-name">bookMultipleCustomers(Kadambari, kadambari@gmail.com, 9876543210, Deluxe Room, 2026-12-19, 2026-12-20)</span>
+                <span class="method-start">3364 ms</span>
+              </div> <!-- test-method -->
+              <div class="test-method">
+                <span class="method-name">bookMultipleCustomers(Ankit, ankit@gmail.com, 9876543211, Standard Room, 2026-12-19, 2026-12-20)</span>
+                <span class="method-start">6008 ms</span>
+              </div> <!-- test-method -->
+              <div class="test-method">
+                <span class="method-name">bookMultipleCustomers(Ritika, Ritika@gmail.com, 9876555612,  Deluxe Room, 2026-12-19, 2026-12-21)</span>
+                <span class="method-start">8557 ms</span>
+              </div> <!-- test-method -->
+              <div class="test-method">
+                <span class="method-name">bookMultipleCustomers(Sarth, Sarth@gmail.com, 9034563127,  Standard Room, 2026-12-19, 2026-12-21)</span>
+                <span class="method-start">11039 ms</span>
+              </div> <!-- test-method -->
+              <div class="test-method">
+                <span class="method-name">bookMultipleCustomers(Aditi, Aditi@gmail.com, 9876673152, Deluxe Room, 2026-12-19, 2026-12-21)</span>
+                <span class="method-start">13505 ms</span>
+              </div> <!-- test-method -->
+              <div class="test-method">
+                <span class="method-name">bookMultipleCustomers(Rahul, Rahul@gmail.com, 9876567890, Standard Room, 2026-12-19, 2026-12-21)</span>
+                <span class="method-start">15960 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-class after">
+                <span class="method-name">tearDown</span>
+                <span class="method-start">18401 ms</span>
+              </div> <!-- configuration-class after -->
+          </div> <!-- main-panel-content rounded-window-bottom -->
+        </div> <!-- panel -->
+      </div> <!-- main-panel-root -->
+    </div> <!-- wrapper -->
+  </body>
+<script type="text/javascript" src="testng-reports2.js"></script>
+</html>
